@@ -1,6 +1,7 @@
 # RemoteDesk
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-5b8dff.svg)](LICENSE)
+[![build](https://github.com/keysliong/RemoteDesk/actions/workflows/build.yml/badge.svg)](https://github.com/keysliong/RemoteDesk/actions/workflows/build.yml)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%2B%20Android-2ea44f.svg)](#)
 [![Release](https://img.shields.io/github/v/release/keysliong/RemoteDesk?color=5b8dff)](https://github.com/keysliong/RemoteDesk/releases/latest)
 [![Pages](https://img.shields.io/badge/site-live-9b7bff.svg)](https://keysliong.github.io/RemoteDesk/)
