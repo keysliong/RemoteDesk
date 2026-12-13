@@ -4,325 +4,356 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RemoteDesk — управление компьютером с телефона</title>
-<meta name="description" content="Полный контроль рабочего стола Windows с Android-телефона через интернет: экран, мышь, клавиатура и буфер обмена. Бесплатно, без аккаунтов и без локальной сети.">
-<meta property="og:title" content="RemoteDesk — управление компьютером с телефона">
-<meta property="og:description" content="Рабочий стол Windows на экране Android: мышь, клавиатура, буфер обмена. Через интернет, бесплатно.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="img/app-remote.webp">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Crect width='108' height='108' rx='22' fill='%231f2530'/%3E%3Crect x='18' y='30' width='50' height='34' rx='5' fill='%235b8dff'/%3E%3Crect x='24' y='36' width='38' height='22' fill='%2312141a'/%3E%3Crect x='64' y='54' width='26' height='34' rx='5' fill='%239bb6ff'/%3E%3C/svg%3E">
+<meta name="description" content="RemoteDesk показывает рабочий стол Windows на Android-телефоне: мышь, клавиатура, буфер обмена. Через интернет, бесплатно, без аккаунтов.">
+<meta name="theme-color" content="#101418">
+<meta property="og:title" content="RemoteDesk — ваш компьютер в кармане">
+<meta property="og:description" content="Полный контроль Windows с телефона через интернет. Бесплатно, без регистрации.">
+<meta property="og:image" content="img/app-landscape.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 108'%3E%3Crect width='108' height='108' rx='24' fill='%231c2126'/%3E%3Crect x='16' y='30' width='50' height='34' rx='5' fill='%23aac7ff'/%3E%3Crect x='22' y='36' width='38' height='22' fill='%23101418'/%3E%3Crect x='64' y='54' width='26' height='34' rx='5' fill='%23d6e3ff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,300..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0&display=block" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
 
-<header class="nav">
-  <div class="wrap nav-inner">
+<header class="top">
+  <div class="wrap">
     <a class="brand" href="#top">
-      <svg class="logo" viewBox="0 0 108 108" aria-hidden="true">
-        <rect x="8" y="22" width="60" height="42" rx="6" fill="#5b8dff"/>
-        <rect x="15" y="29" width="46" height="28" fill="#0b0d12"/>
-        <rect x="30" y="70" width="16" height="6" rx="2" fill="#5b8dff"/>
-        <rect x="66" y="52" width="30" height="40" rx="6" fill="#9bb6ff"/>
-        <rect x="71" y="58" width="20" height="28" fill="#0b0d12"/>
+      <svg viewBox="0 0 108 108" aria-hidden="true">
+        <rect x="8" y="22" width="60" height="42" rx="7" fill="#aac7ff"/>
+        <rect x="15" y="29" width="46" height="28" rx="3" fill="#101418"/>
+        <rect x="31" y="69" width="14" height="6" rx="3" fill="#aac7ff"/>
+        <rect x="66" y="52" width="30" height="40" rx="7" fill="#d6e3ff"/>
+        <rect x="71" y="58" width="20" height="28" rx="3" fill="#101418"/>
       </svg>
       <span>RemoteDesk</span>
     </a>
-    <nav class="links">
-      <a href="#features">Возможности</a>
-      <a href="#how">Как работает</a>
-      <a href="#install">Установка</a>
-      <a href="#faq">Вопросы</a>
-      <a class="btn ghost small" href="https://github.com/keysliong/RemoteDesk" target="_blank" rel="noopener">GitHub</a>
+    <nav class="nav">
+      <a class="link hide-s" href="#features">Возможности</a>
+      <a class="link hide-s" href="#connect">Подключение</a>
+      <a class="link hide-s" href="#install">Установка</a>
+      <a class="link hide-s" href="#faq">Вопросы</a>
+      <a class="link repo" href="https://github.com/keysliong/RemoteDesk" target="_blank" rel="noopener">
+        <span class="ico" style="font-size:18px">code</span>GitHub
+      </a>
     </nav>
   </div>
 </header>
 
 <main id="top">
 
-  <section class="hero">
-    <div class="wrap hero-inner">
-      <div class="hero-text">
-        <span class="tag">Windows → Android · бесплатно и без регистрации</span>
-        <h1>Ваш компьютер<br><span class="grad">в кармане</span></h1>
-        <p class="lead">
-          Полный контроль рабочего стола Windows с телефона: смотрите экран,
-          двигайте курсор, печатайте и копируйте текст. Через интернет —
-          из любой сети, а не только по домашнему Wi-Fi.
-        </p>
-        <div class="cta">
-          <a class="btn primary" href="https://github.com/keysliong/RemoteDesk/releases/latest/download/RemoteDesk.apk">Скачать APK</a>
-          <a class="btn" href="#install">Как установить</a>
-        </div>
-        <ul class="meta">
-          <li><b>2–5 КБ</b> на изменение кадра</li>
-          <li><b>10–30 fps</b> по сети</li>
-          <li><b>0 ₽</b> и без аккаунтов</li>
-        </ul>
-      </div>
-      <div class="hero-art">
-        <div class="phone">
-          <img src="img/app-remote.webp" alt="Рабочий стол Windows на экране телефона" loading="eager">
-        </div>
-        <div class="glow"></div>
-      </div>
-    </div>
-  </section>
+  <div class="hero wrap">
+    <span class="blob spin deco a"></span>
+    <span class="blob spin deco b"></span>
 
-  <section id="features" class="section">
-    <div class="wrap">
-      <h2>Что умеет</h2>
-      <p class="sub">Не «стрим экрана на посмотреть», а полноценное управление.</p>
-      <div class="grid">
-        <article class="card">
-          <div class="ico">🖱️</div>
+    <a class="chip" href="#features">
+      <span class="blob dot"><span class="ico">bolt</span></span>
+      Передаём только изменившиеся области — 2–5 КБ на кадр
+    </a>
+
+    <h1>Ваш компьютер<br><em>в кармане</em></h1>
+
+    <p class="lead">
+      RemoteDesk показывает рабочий стол Windows на телефоне и превращает жесты
+      в мышь и клавиатуру. Через интернет — из любой сети, а не только
+      по домашнему Wi-Fi.
+    </p>
+
+    <p class="meta">
+      <span><span class="ico">speed</span>10–30 fps</span>
+      <span><span class="ico">bolt</span>2–5 КБ на кадр</span>
+      <span><span class="ico">lock</span>без аккаунтов</span>
+      <span><span class="ico">payments</span>0 ₽</span>
+    </p>
+
+    <div class="cta">
+      <a class="download" href="https://github.com/keysliong/RemoteDesk/releases/latest/download/RemoteDesk.apk">
+        <span class="blob"><span class="ico">download</span></span>
+        <span>Скачать APK<small>Бесплатно · Android 8.0+ · 6 МБ</small></span>
+      </a>
+      <a class="ghost" href="https://github.com/keysliong/RemoteDesk" target="_blank" rel="noopener">
+        <span class="blob alt"><span class="ico">code</span></span>Исходный код
+      </a>
+      <a class="ghost" href="#install">
+        <span class="blob alt"><span class="ico">help</span></span>Как установить
+      </a>
+    </div>
+
+    <div class="mock">
+      <img src="img/app-landscape.webp" alt="Рабочий стол Windows в приложении RemoteDesk на телефоне в горизонтальной ориентации">
+    </div>
+    <p class="mock-cap">Горизонтальная ориентация: весь экран, панель клавиш и статус канала</p>
+  </div>
+
+  <section id="features" class="wrap">
+    <p class="kicker reveal">Возможности</p>
+    <h2 class="reveal">Не «посмотреть», а управлять</h2>
+    <p class="sub reveal">Телефон становится монитором, мышью и клавиатурой вашего ПК — без установки серверов и настройки роутера.</p>
+
+    <div class="grid">
+      <div class="card wide reveal">
+        <span class="blob"><span class="ico">mouse</span></span>
+        <div>
           <h3>Полный контроль</h3>
-          <p>Курсор, левый и правый клик, колесо, перетаскивание и выделение. Ввод уходит в Windows обычными событиями <code>SendInput</code>.</p>
-        </article>
-        <article class="card">
-          <div class="ico">📉</div>
-          <h3>Экономный трафик</h3>
-          <p>Уходит только изменившийся прямоугольник: движение курсора — 2–5 КБ вместо 65 КБ. На статичном экране передача почти останавливается.</p>
-        </article>
-        <article class="card">
-          <div class="ico">🌍</div>
-          <h3>Из любой сети</h3>
-          <p>Мобильный интернет, чужой Wi-Fi, CGNAT — без статического IP и настройки роутера. Через Tailscale или бесплатный туннель.</p>
-        </article>
-        <article class="card">
-          <div class="ico">👆</div>
-          <h3>Жесты</h3>
-          <p>Тап — клик, удержание — правый, свайп — курсор, два пальца — прокрутка, щипок — масштаб, отдельная кнопка — «зажать ЛКМ».</p>
-        </article>
-        <article class="card">
-          <div class="ico">⌨️</div>
-          <h3>Клавиатура и буфер</h3>
-          <p>Ввод любого текста и эмодзи без привязки к раскладке ПК, комбинации Ctrl/Alt/Shift/Win, Esc, Tab, F5, стрелки, обмен буфером обмена.</p>
-        </article>
-        <article class="card">
-          <div class="ico">🔐</div>
-          <h3>Закрыто снаружи</h3>
-          <p>Токен на 256 бит, сравнение в постоянном времени, защита от перебора. Порт не публикуется в интернет — агент слушает только свой адрес.</p>
-        </article>
+          <p>Курсор, левый и правый клик, колесо, перетаскивание и выделение. Ввод уходит в Windows обычными событиями <code>SendInput</code>, поэтому работает в любом приложении — от проводника до игры.</p>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <span class="blob"><span class="ico">speed</span></span>
+        <h3>Экономный трафик</h3>
+        <p>Уходит только изменившийся прямоугольник: движение курсора — 2–5 КБ вместо 65 КБ. На статичном экране передача почти останавливается.</p>
+      </div>
+
+      <div class="card reveal">
+        <span class="blob"><span class="ico">public</span></span>
+        <h3>Из любой сети</h3>
+        <p>Мобильный интернет, чужой Wi-Fi, CGNAT — без статического IP, проброса портов и настройки роутера.</p>
+      </div>
+
+      <div class="card reveal">
+        <span class="blob"><span class="ico">touch_app</span></span>
+        <h3>Жесты</h3>
+        <p>Тап — клик, удержание — правый, свайп — курсор, два пальца — прокрутка, щипок — масштаб. Отдельная кнопка «зажать ЛКМ» для перетаскивания.</p>
+      </div>
+
+      <div class="card reveal">
+        <span class="blob"><span class="ico">keyboard</span></span>
+        <h3>Клавиатура и буфер</h3>
+        <p>Любой текст и эмодзи без привязки к раскладке ПК, комбинации Ctrl/Alt/Shift/Win, Esc, Tab, F5, стрелки и обмен буфером обмена.</p>
+      </div>
+
+      <div class="card reveal">
+        <span class="blob"><span class="ico">fullscreen</span></span>
+        <h3>Вписать или заполнить</h3>
+        <p>Весь экран целиком или крупно без полей, с прокруткой пальцем. Переключается одной кнопкой в панели.</p>
+      </div>
+
+      <div class="card reveal">
+        <span class="blob"><span class="ico">bookmark</span></span>
+        <h3>Сохранённые компьютеры</h3>
+        <p>Адрес и токен приходят одной строкой <code>LINK</code>. Приложение запоминает их и подключается одним нажатием.</p>
+      </div>
+
+      <div class="card reveal">
+        <span class="blob"><span class="ico">sync</span></span>
+        <h3>Само восстанавливается</h3>
+        <p>Связь переподключается после сна телефона, смены сети или перезапуска агента. На ПК туннель поднимается заново сам.</p>
       </div>
     </div>
   </section>
 
-  <section id="how" class="section alt">
-    <div class="wrap">
-      <h2>Как это работает</h2>
-      <p class="sub">Три шага и одна строка подключения.</p>
+  <section id="connect" class="wrap">
+    <p class="kicker reveal">Подключение</p>
+    <h2 class="reveal">Всё бесплатно</h2>
+    <p class="sub reveal">Выбирайте по ситуации: агент умеет сам переключаться между бесплатными туннелями, если один не отвечает.</p>
 
-      <div class="steps">
-        <div class="step">
-          <span class="num">1</span>
-          <h3>Запустить агент на ПК</h3>
-          <p><code>host\start.bat</code> — поставит зависимости, поднимет сервер и покажет строку <code>LINK</code> с адресом и токеном.</p>
-        </div>
-        <div class="step">
-          <span class="num">2</span>
-          <h3>Установить приложение</h3>
-          <p>Скачайте APK, разрешите установку из неизвестных источников и откройте RemoteDesk.</p>
-        </div>
-        <div class="step">
-          <span class="num">3</span>
-          <h3>Вставить LINK</h3>
-          <p>Адрес и токен подхватятся автоматически. Дальше компьютер сохраняется в списке и подключается одним нажатием.</p>
-        </div>
+    <div class="grid">
+      <div class="card reveal">
+        <span class="blob"><span class="ico">cloud</span></span>
+        <h3>Tailscale<span class="tag">рекомендуется</span></h3>
+        <p>Аккаунт Tailscale на ПК и телефоне. Соединение напрямую по WireGuard, без посредников.</p>
+        <p class="speed"><span>скорость <b>высокая</b></span><span>адрес <b>100.x.y.z</b></span></p>
       </div>
 
-      <div class="scheme">
-        <div class="node">
-          <span class="node-title">Телефон</span>
-          <span class="node-sub">Android · жесты, клавиатура</span>
-        </div>
-        <div class="pipe">
-          <span>WebSocket</span>
-          <em>кадры + события</em>
-        </div>
-        <div class="node">
-          <span class="node-title">Транспорт</span>
-          <span class="node-sub">Tailscale / туннель</span>
-        </div>
-        <div class="pipe">
-          <span>WebSocket</span>
-          <em>127.0.0.1</em>
-        </div>
-        <div class="node accent">
-          <span class="node-title">Агент ПК</span>
-          <span class="node-sub">Python · экран, ввод</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="transport" class="section">
-    <div class="wrap">
-      <h2>Как соединить устройства</h2>
-      <p class="sub">Всё бесплатно. Выбирайте по ситуации — агент умеет переключаться сам.</p>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr><th>Вариант</th><th>Что нужно</th><th>Скорость</th><th>Адрес</th></tr>
-          </thead>
-          <tbody>
-            <tr class="best">
-              <td><b>Tailscale</b> <span class="pill">рекомендуется</span></td>
-              <td>Аккаунт Tailscale на ПК и телефоне</td>
-              <td class="good">высокая</td>
-              <td><code>100.x.y.z</code>, не меняется</td>
-            </tr>
-            <tr>
-              <td>Cloudflare</td>
-              <td><code>cloudflared.exe</code></td>
-              <td class="good">высокая</td>
-              <td><code>*.trycloudflare.com</code></td>
-            </tr>
-            <tr>
-              <td>localhost.run</td>
-              <td>OpenSSH из Windows</td>
-              <td class="mid">средняя</td>
-              <td><code>*.lhr.life</code></td>
-            </tr>
-            <tr>
-              <td>serveo.net</td>
-              <td>OpenSSH из Windows</td>
-              <td class="good">высокая</td>
-              <td><code>*.serveousercontent.com</code></td>
-            </tr>
-            <tr>
-              <td>Свой сервер</td>
-              <td>VPS с SSH</td>
-              <td class="good">высокая</td>
-              <td>ваш домен</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="note">
-        Бесплатные туннели ограничивают частоту подключений и меняют адрес после
-        перезапуска. Для ежедневной работы надёжнее Tailscale: соединение идёт
-        напрямую между устройствами по WireGuard, без посредников.
-      </p>
-    </div>
-  </section>
-
-  <section id="install" class="section alt">
-    <div class="wrap">
-      <h2>Установка</h2>
-      <p class="sub">Windows 10/11 и Android 8.0+.</p>
-
-      <div class="cols">
-        <div class="panel">
-          <h3>1 · Компьютер</h3>
-          <p>Нужен Python 3.10+ (при установке отметьте «Add python.exe to PATH»).</p>
-          <pre><code>git clone https://github.com/keysliong/RemoteDesk.git
-cd RemoteDesk\host
-start.bat</code></pre>
-          <p>В консоли появится:</p>
-          <pre class="term"><code>  ADDRESS : http://100.99.185.91:8099
-  TOKEN   : pu2dxaz…
-  LINK    : http://100.99.185.91:8099#pu2dxaz…</code></pre>
-          <p class="small">Окно консоли должно оставаться открытым — это и есть удалённый доступ.</p>
-        </div>
-
-        <div class="panel">
-          <h3>2 · Телефон</h3>
-          <p>Скачайте APK и установите (разрешите установку из неизвестных источников):</p>
-          <p><a class="btn primary wide" href="https://github.com/keysliong/RemoteDesk/releases/latest/download/RemoteDesk.apk">Скачать RemoteDesk.apk</a></p>
-          <p>Или по кабелю:</p>
-          <pre><code>adb install -r app-debug.apk</code></pre>
-          <h3 class="mt">3 · Подключение</h3>
-          <p>Вставьте строку <code>LINK</code> в поле «Адрес ПК» — всё после <code>#</code> подхватится как токен. Нажмите «Сохранить» и «Подключиться».</p>
-        </div>
+      <div class="card reveal">
+        <span class="blob"><span class="ico">lan</span></span>
+        <h3>Cloudflare</h3>
+        <p>Скачивается <code>cloudflared.exe</code>, аккаунт не нужен. Хорошая скорость, адрес меняется после перезапуска.</p>
+        <p class="speed"><span>скорость <b>высокая</b></span><span>адрес <b>*.trycloudflare.com</b></span></p>
       </div>
 
-      <div class="shots">
-        <figure>
-          <img src="img/app-main.webp" alt="Экран подключения" loading="lazy">
-          <figcaption>Адрес и токен в одном поле</figcaption>
-        </figure>
-        <figure>
-          <img src="img/app-remote.webp" alt="Рабочий стол на телефоне" loading="lazy">
-          <figcaption>Рабочий стол и панель клавиш</figcaption>
-        </figure>
+      <div class="card reveal">
+        <span class="blob"><span class="ico">terminal</span></span>
+        <h3>localhost.run</h3>
+        <p>Обычный OpenSSH из Windows. Ничего скачивать не нужно, подходит как запасной вариант.</p>
+        <p class="speed"><span>скорость <b>средняя</b></span><span>адрес <b>*.lhr.life</b></span></p>
+      </div>
+
+      <div class="card reveal">
+        <span class="blob"><span class="ico">terminal</span></span>
+        <h3>serveo.net</h3>
+        <p>Тоже через SSH, без регистрации. Иногда ограничивает частоту новых туннелей.</p>
+        <p class="speed"><span>скорость <b>высокая</b></span><span>адрес <b>*.serveousercontent.com</b></span></p>
+      </div>
+
+      <div class="card reveal">
+        <span class="blob"><span class="ico">dns</span></span>
+        <h3>Свой сервер</h3>
+        <p>SSH-туннель до вашей машины: трафик не проходит через чужие сервисы. Подойдёт VPS за 3–5 $ или Oracle Always Free.</p>
+        <p class="speed"><span>скорость <b>высокая</b></span><span>адрес <b>ваш домен</b></span></p>
+      </div>
+
+      <div class="card reveal">
+        <span class="blob"><span class="ico">router</span></span>
+        <h3>Локальная сеть</h3>
+        <p>Дома можно вообще без туннеля: <code>--no-tunnel</code> и адрес компьютера в Wi-Fi. Полезно для отладки.</p>
+        <p class="speed"><span>скорость <b>максимальная</b></span><span>адрес <b>192.168.x.x</b></span></p>
       </div>
     </div>
   </section>
 
-  <section id="security" class="section">
-    <div class="wrap">
-      <h2>Безопасность</h2>
-      <div class="grid two">
-        <div class="card">
-          <h3>Токен вместо пароля</h3>
-          <p>32 случайных байта, сравнение в постоянном времени. После 12 неудачных попыток за минуту новые подключения блокируются на 90 секунд.</p>
-        </div>
-        <div class="card">
-          <h3>Порт не виден извне</h3>
-          <p>С Tailscale агент слушает только адрес <code>100.x.y.z</code>: снаружи в него не попасть, в локальной сети — тоже.</p>
-        </div>
-        <div class="card">
-          <h3>Шифрование канала</h3>
-          <p>Tailscale — WireGuard. Туннели — TLS. Свой сервер — SSH-туннель до вашей машины.</p>
-        </div>
-        <div class="card">
-          <h3>Что стоит помнить</h3>
-          <p>Пока телефон подключён, экран ПК виден любому, кто получил LINK. Храните строку как пароль и меняйте токен через <code>--rotate-token</code>.</p>
-        </div>
+  <section id="install" class="wrap">
+    <p class="kicker reveal">Установка</p>
+    <h2 class="reveal">Три шага</h2>
+    <p class="sub reveal">Компьютер на Windows 10/11, телефон на Android 8.0 и новее.</p>
+
+    <div class="steps">
+      <div class="step reveal">
+        <span class="blob n">1</span>
+        <h3>Агент на ПК</h3>
+        <p>Нужен Python 3.10+ (отметьте «Add python.exe to PATH»).</p>
+        <pre><span class="p">git clone</span> https://github.com/keysliong/RemoteDesk.git
+<span class="p">cd</span> RemoteDesk\host
+start.bat</pre>
+      </div>
+
+      <div class="step reveal">
+        <span class="blob n">2</span>
+        <h3>Приложение</h3>
+        <p>Скачайте APK и разрешите установку из неизвестных источников. Или по кабелю:</p>
+        <pre><span class="p">adb install -r</span> RemoteDesk.apk</pre>
+        <p style="margin-top:14px">Панель клавиш, жесты и ввод текста уже внутри.</p>
+      </div>
+
+      <div class="step reveal">
+        <span class="blob n">3</span>
+        <h3>Вставьте LINK</h3>
+        <p>В консоли появится строка с адресом и токеном. Всё после <code>#</code> подхватится автоматически.</p>
+        <pre><span class="ok">ADDRESS</span> : http://100.99.185.91:8099
+<span class="ok">LINK    </span> : http://100.99.185.91:8099#pu2dxaz…</pre>
+      </div>
+    </div>
+
+    <div class="note reveal">
+      <span class="ico">info</span>
+      <span>Окно консоли должно оставаться открытым — это и есть удалённый доступ. Нажмите «Сохранить» в приложении, чтобы подключаться одним касанием.</span>
+    </div>
+
+    <div class="shots">
+      <figure class="reveal">
+        <img src="img/app-main.webp" alt="Экран подключения в приложении" loading="lazy">
+        <figcaption>Адрес и токен в одном поле</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="img/app-remote.webp" alt="Рабочий стол Windows на телефоне" loading="lazy">
+        <figcaption>Рабочий стол и панель клавиш</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="security" class="wrap">
+    <p class="kicker reveal">Безопасность</p>
+    <h2 class="reveal">Закрыто снаружи</h2>
+    <p class="sub reveal">Порт не публикуется в интернет, доступ закрыт токеном, канал шифруется.</p>
+
+    <div class="grid">
+      <div class="card reveal">
+        <span class="blob"><span class="ico">lock</span></span>
+        <h3>Токен вместо пароля</h3>
+        <p>32 случайных байта, сравнение в постоянном времени. После 12 неудачных попыток за минуту новые подключения блокируются на 90 секунд.</p>
+      </div>
+
+      <div class="card reveal">
+        <span class="blob"><span class="ico">visibility_off</span></span>
+        <h3>Порт не виден извне</h3>
+        <p>С Tailscale агент слушает только адрес <code>100.x.y.z</code>: снаружи в него не попасть, в локальной сети — тоже.</p>
+      </div>
+
+      <div class="card reveal">
+        <span class="blob"><span class="ico">vpn_key</span></span>
+        <h3>Шифрование канала</h3>
+        <p>Tailscale — WireGuard. Бесплатные туннели — TLS. Свой сервер — SSH до вашей машины.</p>
+      </div>
+
+      <div class="card reveal">
+        <span class="blob"><span class="ico">info</span></span>
+        <h3>Что стоит помнить</h3>
+        <p>Пока телефон подключён, экран ПК виден любому, кто получил <code>LINK</code>. Храните строку как пароль и меняйте токен через <code>--rotate-token</code>.</p>
       </div>
     </div>
   </section>
 
-  <section id="faq" class="section alt">
-    <div class="wrap narrow">
-      <h2>Вопросы</h2>
-      <details>
-        <summary>Нужен ли статический IP или настройка роутера?</summary>
-        <p>Нет. Агент сам поднимает исходящее соединение, поэтому работает и за NAT, и за мобильным оператором.</p>
+  <section id="faq" class="wrap">
+    <p class="kicker reveal">Вопросы</p>
+    <h2 class="reveal">Коротко о главном</h2>
+    <div style="margin-top:26px">
+      <details class="reveal">
+        <summary>Нужен ли статический IP или настройка роутера?<span class="ico">expand_more</span></summary>
+        <p>Нет. Агент поднимает исходящее соединение, поэтому работает за NAT и за мобильным оператором.</p>
       </details>
-      <details>
-        <summary>Работает через мобильный интернет?</summary>
+      <details class="reveal">
+        <summary>Работает через мобильный интернет?<span class="ico">expand_more</span></summary>
         <p>Да, это основной сценарий. Через Tailscale скорость обычно близка к локальной.</p>
       </details>
-      <details>
-        <summary>Почему картинка иногда тормозит?</summary>
-        <p>Бесплатные туннели делят канал со всеми и меняют адрес. Переключитесь на Tailscale или смените профиль качества на «Экономный».</p>
+      <details class="reveal">
+        <summary>Почему картинка иногда тормозит?<span class="ico">expand_more</span></summary>
+        <p>Бесплатные туннели делят канал со всеми и меняют адрес. Переключитесь на Tailscale или выберите профиль «Экономный».</p>
       </details>
-      <details>
-        <summary>Есть ли версия для iPhone?</summary>
+      <details class="reveal">
+        <summary>Есть ли версия для iPhone?<span class="ico">expand_more</span></summary>
         <p>Пока нет: приложение написано под Android. Протокол открытый, клиент можно собрать на чём угодно.</p>
       </details>
-      <details>
-        <summary>Несколько мониторов?</summary>
+      <details class="reveal">
+        <summary>Несколько мониторов?<span class="ico">expand_more</span></summary>
         <p>Да: <code>python run.py --monitor 2</code> или смена монитора из приложения.</p>
       </details>
-      <details>
-        <summary>Что с приватностью?</summary>
+      <details class="reveal">
+        <summary>Что с приватностью?<span class="ico">expand_more</span></summary>
         <p>Всё работает на ваших устройствах. При использовании бесплатных туннелей трафик проходит через их серверы — для конфиденциальной работы используйте Tailscale или свой VPS.</p>
       </details>
     </div>
   </section>
 
-  <section class="cta-end">
-    <div class="wrap">
-      <h2>Свой компьютер под рукой</h2>
-      <p>Бесплатно, открытый код, без подписок.</p>
-      <div class="cta center">
-        <a class="btn primary" href="https://github.com/keysliong/RemoteDesk/releases/latest/download/RemoteDesk.apk">Скачать APK</a>
-        <a class="btn" href="https://github.com/keysliong/RemoteDesk" target="_blank" rel="noopener">Код на GitHub</a>
-      </div>
+  <div class="final wrap">
+    <span class="blob deco" style="left:-60px;top:-40px"></span>
+    <span class="blob alt deco" style="right:-70px;bottom:-60px"></span>
+    <h2>Свой компьютер под рукой</h2>
+    <p>Открытый код, MIT, без подписок и аккаунтов.</p>
+    <div class="cta">
+      <a class="download" href="https://github.com/keysliong/RemoteDesk/releases/latest/download/RemoteDesk.apk">
+        <span class="blob"><span class="ico">download</span></span>
+        <span>Скачать APK<small>Android 8.0+ · 6 МБ</small></span>
+      </a>
+      <a class="ghost" href="https://github.com/keysliong/RemoteDesk" target="_blank" rel="noopener">
+        <span class="blob"><span class="ico">code</span></span>GitHub
+      </a>
     </div>
-  </section>
+  </div>
+
 </main>
 
 <footer>
-  <div class="wrap foot">
+  <div class="wrap">
     <span>RemoteDesk · MIT</span>
-    <span class="dot">·</span>
     <a href="https://github.com/keysliong/RemoteDesk" target="_blank" rel="noopener">GitHub</a>
-    <span class="dot">·</span>
+    <a href="https://github.com/keysliong/RemoteDesk/releases" target="_blank" rel="noopener">Релизы</a>
     <a href="https://github.com/keysliong/RemoteDesk/blob/main/docs/PROTOCOL.md" target="_blank" rel="noopener">Протокол</a>
+    <a href="https://github.com/keysliong/RemoteDesk/blob/main/README.md" target="_blank" rel="noopener">Документация</a>
   </div>
 </footer>
+
+<script>
+  (function () {
+    var items = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+      items.forEach(function (el) { el.classList.add('in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    items.forEach(function (el) { io.observe(el); });
+  })();
+</script>
 
 </body>
 </html>
