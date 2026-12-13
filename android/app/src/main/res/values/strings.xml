@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RemoteDesk</string>
+    <string name="connect">Подключиться</string>
+    <string name="save">Сохранить</string>
+    <string name="address_hint">Адрес ПК (https://… или http://…)</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="presets">
+        <item>Экономный — 960px, 15 fps</item>
+        <item>Сбалансированный — 1280px, 25 fps</item>
+        <item>Максимум качества — 1600px, 30 fps</item>
+    </string-array>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RemoteDesk" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">#12141a</item>
+        <item name="android:navigationBarColor">#12141a</item>
+        <item name="colorPrimary">#5b8dff</item>
+    </style>
+
+    <style name="Theme.RemoteDesk.Fullscreen" parent="Theme.RemoteDesk">
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>
