@@ -7,6 +7,8 @@
 
 **Сайт проекта:** https://keysliong.github.io/RemoteDesk/
 
+<img src="docs/img/app-remote.webp" alt="Рабочий стол Windows на экране Android-телефона" width="300">
+
 Удалённое управление компьютером с телефона через интернет: рабочий стол Windows
 на экране Android-телефона, управление мышью, клавиатурой и буфером обмена.
 
